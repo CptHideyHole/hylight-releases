@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "serial": 2,
-  "issued": "2026-11-23T05:23:37Z",
+  "serial": 3,
+  "issued": "2026-11-29T14:51:37Z",
   "kill": {
     "all": false,
     "hylight_versions": [],
     "game_builds": [],
     "message": ""
   },
-  "latest": "0.1.0-test.2",
+  "latest": "0.1.0-test.3",
   "versions": {
     "0.1.0-test.1": {
       "files": {
@@ -47,6 +47,25 @@
       ],
       "allow_same_shaders": true,
       "notes": "Hylight 0.1.0-test.2"
+    },
+    "0.1.0-test.3": {
+      "files": {
+        "HylightSetup.exe": {
+          "url": "https://github.com/CptHideyHole/hylight-releases/releases/download/v0.1.0-test.3/HylightSetup.exe",
+          "sha256": "e293e1ed69ab50aaa87d46a1bb6d7ecbef9396a37a0059e25ed7b120bb95939a",
+          "size": 1420300
+        }
+      },
+      "compatible": [
+        {
+          "patchline": "release",
+          "build": "39",
+          "exe_sha256": "09d4bd2d28b69247e3a4b41d472099594c7e127c05b9b84470e0082fd3a7a773",
+          "shader_digest": "1e04511c7923f8f3"
+        }
+      ],
+      "allow_same_shaders": true,
+      "notes": "Hylight 0.1.0-test.3"
     }
   }
 }
