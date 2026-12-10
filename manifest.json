@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "serial": 3,
-  "issued": "2026-11-29T14:51:37Z",
+  "serial": 4,
+  "issued": "2026-12-10T17:55:27Z",
   "kill": {
     "all": false,
     "hylight_versions": [],
     "game_builds": [],
     "message": ""
   },
-  "latest": "0.1.0-test.3",
+  "latest": "0.1.0-test.4",
   "versions": {
     "0.1.0-test.1": {
       "files": {
@@ -66,6 +66,25 @@
       ],
       "allow_same_shaders": true,
       "notes": "Hylight 0.1.0-test.3"
+    },
+    "0.1.0-test.4": {
+      "files": {
+        "HylightSetup.exe": {
+          "url": "https://github.com/CptHideyHole/hylight-releases/releases/download/v0.1.0-test.4/HylightSetup.exe",
+          "sha256": "082bb0af384a21b93a2fdb3770e7dc7ed0f4b1c86895726eeecd2e8934ffec59",
+          "size": 1476685
+        }
+      },
+      "compatible": [
+        {
+          "patchline": "release",
+          "build": "40",
+          "exe_sha256": "3ebde0bf59fc784bfbf0cff4f95115de0e98705b084683796951628041718c28",
+          "shader_digest": "c66cffb81eb0764a"
+        }
+      ],
+      "allow_same_shaders": true,
+      "notes": "Hylight 0.1.0-test.4 (test pre-release)\n\nFor Hytale Update 8 (0.8.0). Far terrain needs Farlight's Update 8 build on the server.\n\nShores and waves\n- The game's hard white line where water meets land is gone: foam laps at the shore, lit like the water round it.\n- Waves run up onto flat beaches and leave the sand wet. Water tab: Shore foam and Wet shore.\n- Waves move with the wind, show their slopes at a distance, and grow with open water: calm on ponds, rough at sea.\n\nWater and reflections\n- Far shores reflected at night are no longer daylit.\n- No more still dark shapes of deep kelp and rocks, no more shimmering dots in reflected clouds partway out.\n- Reflected land keeps its shape close up; near and far water meet cleanly at the edge of the loaded land.\n\nLand and light\n- Far land no longer overlaps the land the game draws itself.\n- Sunlight in haze builds more gently, so land a few hundred blocks toward the sun no longer goes grey.\n- Leaves no longer flash with spots of light.\n"
     }
   }
 }
