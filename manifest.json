@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "serial": 4,
-  "issued": "2026-12-10T17:55:27Z",
+  "serial": 5,
+  "issued": "2026-12-11T14:48:45Z",
   "kill": {
     "all": false,
     "hylight_versions": [],
     "game_builds": [],
     "message": ""
   },
-  "latest": "0.1.0-test.4",
+  "latest": "0.1.0-test.5",
   "versions": {
     "0.1.0-test.1": {
       "files": {
@@ -85,6 +85,25 @@
       ],
       "allow_same_shaders": true,
       "notes": "Hylight 0.1.0-test.4 (test pre-release)\n\nFor Hytale Update 8 (0.8.0). Far terrain needs Farlight's Update 8 build on the server.\n\nShores and waves\n- The game's hard white line where water meets land is gone: foam laps at the shore, lit like the water round it.\n- Waves run up onto flat beaches and leave the sand wet. Water tab: Shore foam and Wet shore.\n- Waves move with the wind, show their slopes at a distance, and grow with open water: calm on ponds, rough at sea.\n\nWater and reflections\n- Far shores reflected at night are no longer daylit.\n- No more still dark shapes of deep kelp and rocks, no more shimmering dots in reflected clouds partway out.\n- Reflected land keeps its shape close up; near and far water meet cleanly at the edge of the loaded land.\n\nLand and light\n- Far land no longer overlaps the land the game draws itself.\n- Sunlight in haze builds more gently, so land a few hundred blocks toward the sun no longer goes grey.\n- Leaves no longer flash with spots of light.\n"
+    },
+    "0.1.0-test.5": {
+      "files": {
+        "HylightSetup.exe": {
+          "url": "https://github.com/CptHideyHole/hylight-releases/releases/download/v0.1.0-test.5/HylightSetup.exe",
+          "sha256": "0868bb638cfeb3bb174a6aff3bdbd4575c799bc5db778e145a1fe92472a6e8e1",
+          "size": 1475149
+        }
+      },
+      "compatible": [
+        {
+          "patchline": "release",
+          "build": "41",
+          "exe_sha256": "1d496bb2cb7c4ee48bffe93d3f881d7cb17f7b1cf7deed543fe8add87911fcb9",
+          "shader_digest": "c66cffb81eb0764a"
+        }
+      ],
+      "allow_same_shaders": true,
+      "notes": "Hylight 0.1.0-test.5 (test pre-release)\n\nFor Hytale Update 8 (0.8.0). Far terrain needs Farlight's Update 8 build on the server.\n\nFar terrain\n- Joining a server by name works again: Hylight found no Farlight there and kept drawing the last world's far land.\n- No more holes of sky in the ground when flying high: far land is only left out exactly where the game draws its own.\n- No line round the game's chunks in water.\n- The Left to the game settings are gone; they're no longer needed.\n"
     }
   }
 }
