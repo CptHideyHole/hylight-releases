@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "serial": 6,
-  "issued": "2026-12-11T23:13:01Z",
+  "serial": 7,
+  "issued": "2026-12-11T23:26:20Z",
   "kill": {
     "all": false,
     "hylight_versions": [],
     "game_builds": [],
     "message": ""
   },
-  "latest": "0.1.0-test.6",
+  "latest": "0.1.0-test.7",
   "versions": {
     "0.1.0-test.1": {
       "files": {
@@ -123,6 +123,25 @@
       ],
       "allow_same_shaders": true,
       "notes": "Hylight 0.1.0-test.6 (test pre-release)\n\nFor Hytale Update 8 (0.8.0). Far terrain needs Farlight's Update 8 build on the server.\n\nFar terrain\n- Far water shows its real sea bed and true depth instead of a flat painted floor.\n- No dark band where the game's water meets far water.\n- No sky showing through a crack along the edge of the game's own chunks.\n- The panel's title bar says when a newer Hylight is out, even with the background helper off.\n"
+    },
+    "0.1.0-test.7": {
+      "files": {
+        "HylightSetup.exe": {
+          "url": "https://github.com/CptHideyHole/hylight-releases/releases/download/v0.1.0-test.7/HylightSetup.exe",
+          "sha256": "82626916177fdd8cab006c927b6001ea8ea64d20b6cf63b799c9fa67c8be5dc2",
+          "size": 1483724
+        }
+      },
+      "compatible": [
+        {
+          "patchline": "release",
+          "build": "41",
+          "exe_sha256": "1d496bb2cb7c4ee48bffe93d3f881d7cb17f7b1cf7deed543fe8add87911fcb9",
+          "shader_digest": "c66cffb81eb0764a"
+        }
+      ],
+      "allow_same_shaders": true,
+      "notes": "Hylight 0.1.0-test.7 (test pre-release)\n\nFor Hytale Update 8 (0.8.0). Far terrain needs Farlight's Update 8 build on the server.\n\n- After an update, the first time you play Hylight tells you it was updated and to which version.\n"
     }
   }
 }
