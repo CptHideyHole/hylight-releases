@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "serial": 8,
-  "issued": "2026-12-12T16:58:36Z",
+  "serial": 9,
+  "issued": "2026-12-18T01:29:31Z",
   "kill": {
     "all": false,
     "hylight_versions": [],
     "game_builds": [],
     "message": ""
   },
-  "latest": "0.1.0-test.8",
+  "latest": "0.1.0-test.9",
   "versions": {
     "0.1.0-test.1": {
       "files": {
@@ -161,6 +161,25 @@
       ],
       "allow_same_shaders": true,
       "notes": "Hylight 0.1.0-test.8 (test pre-release)\n\nFor Hytale Update 8 (0.8.0). Far terrain needs Farlight's Update 8 build on the server.\n\nFar terrain\n- No sky showing through thin seams between the game's chunks, on land or through water.\n- The line at the edge of the game's own area no longer comes back after a few minutes of play.\n- Where far terrain changes detail, water and land meet without a gap, and the water there moves like the water round it.\n"
+    },
+    "0.1.0-test.9": {
+      "files": {
+        "HylightSetup.exe": {
+          "url": "https://github.com/CptHideyHole/hylight-releases/releases/download/v0.1.0-test.9/HylightSetup.exe",
+          "sha256": "33c03b5ef75125fa743049688ccb9888344912820343b822250879fa62f1b6f6",
+          "size": 1487308
+        }
+      },
+      "compatible": [
+        {
+          "patchline": "release",
+          "build": "41",
+          "exe_sha256": "1d496bb2cb7c4ee48bffe93d3f881d7cb17f7b1cf7deed543fe8add87911fcb9",
+          "shader_digest": "c66cffb81eb0764a"
+        }
+      ],
+      "allow_same_shaders": true,
+      "notes": "Hylight 0.1.0-test.9 (test pre-release)\n\nFor Hytale Update 8 (0.8.0). Far terrain needs Farlight's Update 8 build on the server.\n\nInstalling\n- If Hytale is open when you run HylightSetup, it now offers to close the game for you and carries straight on installing. Start Hytale again afterwards the way you always do.\n"
     }
   }
 }
