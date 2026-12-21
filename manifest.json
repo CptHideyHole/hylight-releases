@@ -1,14 +1,14 @@
 {
   "format": 1,
-  "serial": 9,
-  "issued": "2026-12-18T01:29:31Z",
+  "serial": 10,
+  "issued": "2026-12-21T17:02:58Z",
   "kill": {
     "all": false,
     "hylight_versions": [],
     "game_builds": [],
     "message": ""
   },
-  "latest": "0.1.0-test.9",
+  "latest": "0.1.0-test.10",
   "versions": {
     "0.1.0-test.1": {
       "files": {
@@ -180,6 +180,25 @@
       ],
       "allow_same_shaders": true,
       "notes": "Hylight 0.1.0-test.9 (test pre-release)\n\nFor Hytale Update 8 (0.8.0). Far terrain needs Farlight's Update 8 build on the server.\n\nInstalling\n- If Hytale is open when you run HylightSetup, it now offers to close the game for you and carries straight on installing. Start Hytale again afterwards the way you always do.\n"
+    },
+    "0.1.0-test.10": {
+      "files": {
+        "HylightSetup.exe": {
+          "url": "https://github.com/CptHideyHole/hylight-releases/releases/download/v0.1.0-test.10/HylightSetup.exe",
+          "sha256": "f7697f2c407d4f41544c260d1f0e1a22a7f7a20f1f8ff8345a6cb7ce6e1c0c0b",
+          "size": 1489357
+        }
+      },
+      "compatible": [
+        {
+          "patchline": "release",
+          "build": "43",
+          "exe_sha256": "c03fbf890f26b443d7dbf9f02d1d6c6f6086bf3dbbbc395bf2ca58c9673ba9af",
+          "shader_digest": "c66cffb81eb0764a"
+        }
+      ],
+      "allow_same_shaders": true,
+      "notes": "Hylight 0.1.0-test.10 (test pre-release)\n\nFor Hytale Update 8 (0.8.0). Far terrain needs Farlight's Update 8 build on the server.\n\nInstalling\n- HylightSetup now finds Hytale when the game is installed somewhere other than the usual folder, for example on another drive.\n- If it still has to ask where Hytale is, you can pick any folder of the game's install, and a wrong pick asks again instead of stopping.\n"
     }
   }
 }
